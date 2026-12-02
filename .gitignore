@@ -35,3 +35,6 @@ Desktop.ini
 # Large Kaggle predictions / submissions (optional)
 # *.zip
 # lab1/data/submission.csv
+
+# CatBoost logs
+catboost_info/
